@@ -1,0 +1,161 @@
+# Amendment P4-1, rerun of Stage P3-1 (b), grid part, with H': the hybrid against COMPoissonReg 0.8.2 (notes/CSDA_PHASE1_SPEC.md)
+
+Points: 3714 (cell centres 3441, switch-edge points 273); hybrid evaluated: 3714; COMPoissonReg evaluable: 3270 (not evaluable: 444, mostly where it cannot bound the sum within ymax = 1e7).
+
+Verdict: PASS. Points beyond a threshold (logZ 1e-10, log-density 1e-8): 145; of these, the hybrid off its own target against the MPFR reference: 0.
+
+| points | evaluable | largest logZ difference | largest log-density difference | largest mean difference (reported only) | largest variance difference (reported only) |
+|---|---|---|---|---|---|
+| all | 3270 | 3.5e-13 | 4.9e-07 | 3.0e-07 | 7.2e+02 |
+| G used | 1478 | 3.5e-13 | 4.9e-07 | 3.0e-07 | 7.2e+02 |
+| series used | 1792 | 5.4e-14 | 4.1e-12 | 3.4e-12 | 2.2e-10 |
+| switch edges | 273 | 4.3e-14 | 4.1e-12 | 3.4e-12 | 2.9e-10 |
+
+Not evaluable by COMPoissonReg, by log nu row: -6: 12, -5.75: 12, -5.5: 12, -5.25: 12, -5: 12, -4.75: 12, -4.5: 12, -4.25: 12, -4: 12, -3.75: 12, -3.5: 12, -3.25: 12, -3: 12, -2.75: 12, -2.5: 12, -2.25: 12, -2: 12, -1.75: 12, -1.5: 12, -1.25: 12, -1: 12, -0.75: 12, -0.5: 12, -0.25: 12, 0: 12, 0.25: 12, 0.5: 12, 0.75: 12, 1: 12, 1.25: 12, 1.5: 12, 1.75: 12, 2: 12, 2.25: 12, 2.5: 12, 2.75: 12, 3: 12.
+
+Points beyond a threshold (with the hybrid's error against the reference):
+- log mean 15.0000, log nu -3.0000 (G): logZ 1.0e-13, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 2.2e-15
+- log mean 14.7500, log nu -2.7500 (G): logZ 7.4e-14, log-density 1.3e-08; reference: logZ 0.0e+00, log-density 3.0e-15
+- log mean 15.0000, log nu -2.7500 (G): logZ 6.8e-14, log-density 1.5e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 15.0000, log nu -2.5000 (G): logZ 7.6e-14, log-density 2.1e-08; reference: logZ 0.0e+00, log-density 8.7e-16
+- log mean 14.7500, log nu -2.2500 (G): logZ 7.2e-14, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 3.4e-15
+- log mean 15.0000, log nu -2.2500 (G): logZ 6.4e-14, log-density 2.3e-08; reference: logZ 1.7e-16, log-density 1.2e-15
+- log mean 14.5000, log nu -2.0000 (G): logZ 5.6e-14, log-density 1.5e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 14.7500, log nu -2.0000 (G): logZ 4.6e-14, log-density 1.6e-08; reference: logZ 0.0e+00, log-density 3.0e-15
+- log mean 15.0000, log nu -2.0000 (G): logZ 4.4e-14, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 2.6e-15
+- log mean 14.2500, log nu -1.7500 (G): logZ 4.4e-14, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 2.9e-15
+- log mean 14.5000, log nu -1.7500 (G): logZ 3.7e-14, log-density 1.4e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 14.7500, log nu -1.7500 (G): logZ 2.8e-14, log-density 1.4e-08; reference: logZ 0.0e+00, log-density 2.2e-15
+- log mean 15.0000, log nu -1.7500 (G): logZ 5.2e-14, log-density 2.9e-08; reference: logZ 0.0e+00, log-density 1.4e-15
+- log mean 14.2500, log nu -1.5000 (G): logZ 3.1e-14, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 1.6e-15
+- log mean 14.5000, log nu -1.5000 (G): logZ 2.2e-14, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 1.6e-15
+- log mean 14.7500, log nu -1.5000 (G): logZ 4.0e-14, log-density 2.5e-08; reference: logZ 0.0e+00, log-density 2.6e-15
+- log mean 15.0000, log nu -1.5000 (G): logZ 4.5e-14, log-density 3.2e-08; reference: logZ 0.0e+00, log-density 1.9e-15
+- log mean 14.2500, log nu -1.2500 (G): logZ 2.5e-14, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 1.3e-15
+- log mean 14.5000, log nu -1.2500 (G): logZ 3.1e-14, log-density 1.8e-08; reference: logZ 0.0e+00, log-density 1.2e-15
+- log mean 14.7500, log nu -1.2500 (G): logZ 2.7e-14, log-density 2.2e-08; reference: logZ 0.0e+00, log-density 3.0e-15
+- log mean 15.0000, log nu -1.2500 (G): logZ 3.3e-14, log-density 3.0e-08; reference: logZ 0.0e+00, log-density 2.6e-15
+- log mean 14.2500, log nu -1.0000 (G): logZ 3.0e-14, log-density 1.6e-08; reference: logZ 0.0e+00, log-density 1.3e-15
+- log mean 14.5000, log nu -1.0000 (G): logZ 2.2e-14, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 1.1e-15
+- log mean 14.7500, log nu -1.0000 (G): logZ 1.9e-14, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 4.9e-15
+- log mean 15.0000, log nu -1.0000 (G): logZ 4.0e-14, log-density 5.0e-08; reference: logZ 0.0e+00, log-density 4.7e-15
+- log mean 14.0000, log nu -0.7500 (G): logZ 1.9e-14, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 1.2e-15
+- log mean 14.2500, log nu -0.7500 (G): logZ 2.3e-14, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 1.1e-15
+- log mean 14.5000, log nu -0.7500 (G): logZ 1.8e-14, log-density 1.9e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 14.7500, log nu -0.7500 (G): logZ 2.1e-14, log-density 2.8e-08; reference: logZ 0.0e+00, log-density 4.2e-15
+- log mean 15.0000, log nu -0.7500 (G): logZ 2.9e-14, log-density 4.7e-08; reference: logZ 0.0e+00, log-density 4.3e-15
+- log mean 14.2500, log nu -0.5000 (G): logZ 1.3e-14, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 1.5e-15
+- log mean 14.5000, log nu -0.5000 (G): logZ 2.0e-14, log-density 2.8e-08; reference: logZ 0.0e+00, log-density 2.4e-15
+- log mean 14.7500, log nu -0.5000 (G): logZ 2.4e-14, log-density 4.3e-08; reference: logZ 0.0e+00, log-density 5.7e-15
+- log mean 15.0000, log nu -0.5000 (G): logZ 1.2e-14, log-density 2.5e-08; reference: logZ 0.0e+00, log-density 5.0e-15
+- log mean 14.2500, log nu -0.2500 (G): logZ 1.4e-14, log-density 1.8e-08; reference: logZ 0.0e+00, log-density 1.5e-15
+- log mean 14.5000, log nu -0.2500 (G): logZ 1.6e-14, log-density 3.2e-08; reference: logZ 0.0e+00, log-density 1.4e-15
+- log mean 14.7500, log nu -0.2500 (G): logZ 9.3e-15, log-density 2.5e-08; reference: logZ 0.0e+00, log-density 4.9e-15
+- log mean 15.0000, log nu -0.2500 (G): logZ 2.1e-14, log-density 5.3e-08; reference: logZ 0.0e+00, log-density 5.4e-15
+- log mean 14.0000, log nu 0.0000 (G): logZ 8.1e-15, log-density 1.0e-08; reference: logZ 0.0e+00, log-density 2.1e-15
+- log mean 14.2500, log nu 0.0000 (G): logZ 1.6e-14, log-density 2.7e-08; reference: logZ 0.0e+00, log-density 1.5e-15
+- log mean 14.5000, log nu 0.0000 (G): logZ 8.2e-15, log-density 1.9e-08; reference: logZ 0.0e+00, log-density 1.9e-15
+- log mean 14.7500, log nu 0.0000 (G): logZ 1.7e-14, log-density 5.1e-08; reference: logZ 0.0e+00, log-density 5.5e-15
+- log mean 15.0000, log nu 0.0000 (G): logZ 2.4e-14, log-density 7.7e-08; reference: logZ 0.0e+00, log-density 5.1e-15
+- log mean 13.7500, log nu 0.2500 (G): logZ 1.5e-14, log-density 2.1e-08; reference: logZ 0.0e+00, log-density 8.7e-16
+- log mean 14.0000, log nu 0.2500 (G): logZ 5.9e-15, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 2.5e-15
+- log mean 14.2500, log nu 0.2500 (G): logZ 1.1e-14, log-density 2.4e-08; reference: logZ 0.0e+00, log-density 3.2e-15
+- log mean 14.5000, log nu 0.2500 (G): logZ 6.8e-15, log-density 2.3e-08; reference: logZ 0.0e+00, log-density 2.8e-15
+- log mean 14.7500, log nu 0.2500 (G): logZ 6.7e-15, log-density 3.2e-08; reference: logZ 0.0e+00, log-density 4.2e-15
+- log mean 15.0000, log nu 0.2500 (G): logZ 2.4e-14, log-density 1.0e-07; reference: logZ 0.0e+00, log-density 7.1e-15
+- log mean 13.7500, log nu 0.5000 (G): logZ 6.9e-15, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 6.6e-16
+- log mean 14.0000, log nu 0.5000 (G): logZ 8.1e-15, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 14.2500, log nu 0.5000 (G): logZ 1.4e-14, log-density 3.8e-08; reference: logZ 0.0e+00, log-density 1.8e-15
+- log mean 14.5000, log nu 0.5000 (G): logZ 7.7e-15, log-density 3.1e-08; reference: logZ 0.0e+00, log-density 3.2e-15
+- log mean 14.7500, log nu 0.5000 (G): logZ 1.8e-14, log-density 8.4e-08; reference: logZ 0.0e+00, log-density 3.9e-15
+- log mean 15.0000, log nu 0.5000 (G): logZ 2.5e-14, log-density 1.4e-07; reference: logZ 0.0e+00, log-density 8.7e-15
+- log mean 13.2500, log nu 0.7500 (G): logZ 9.1e-15, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 2.3e-15
+- log mean 13.5000, log nu 0.7500 (G): logZ 8.0e-15, log-density 1.3e-08; reference: logZ 0.0e+00, log-density 3.4e-15
+- log mean 13.7500, log nu 0.7500 (G): logZ 4.9e-15, log-density 1.4e-08; reference: logZ 0.0e+00, log-density 1.1e-15
+- log mean 14.2500, log nu 0.7500 (G): logZ 8.8e-15, log-density 3.0e-08; reference: logZ 0.0e+00, log-density 1.6e-15
+- log mean 14.5000, log nu 0.7500 (G): logZ 1.3e-14, log-density 6.5e-08; reference: logZ 0.0e+00, log-density 1.8e-15
+- log mean 14.7500, log nu 0.7500 (G): logZ 1.3e-14, log-density 8.6e-08; reference: logZ 0.0e+00, log-density 2.9e-15
+- log mean 15.0000, log nu 0.7500 (G): logZ 1.0e-14, log-density 7.5e-08; reference: logZ 0.0e+00, log-density 1.2e-14
+- log mean 13.0000, log nu 1.0000 (G): logZ 8.3e-15, log-density 1.3e-08; reference: logZ 0.0e+00, log-density 2.4e-15
+- log mean 13.5000, log nu 1.0000 (G): logZ 6.0e-15, log-density 1.3e-08; reference: logZ 0.0e+00, log-density 1.7e-15
+- log mean 13.7500, log nu 1.0000 (G): logZ 6.8e-15, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 9.6e-16
+- log mean 14.0000, log nu 1.0000 (G): logZ 6.8e-15, log-density 3.1e-08; reference: logZ 0.0e+00, log-density 2.8e-15
+- log mean 14.2500, log nu 1.0000 (G): logZ 8.9e-15, log-density 3.9e-08; reference: logZ 0.0e+00, log-density 3.9e-15
+- log mean 14.5000, log nu 1.0000 (G): logZ 1.4e-15, log-density 2.4e-08; reference: logZ 0.0e+00, log-density 1.3e-15
+- log mean 14.7500, log nu 1.0000 (G): logZ 3.6e-15, log-density 5.0e-08; reference: logZ 0.0e+00, log-density 4.2e-15
+- log mean 15.0000, log nu 1.0000 (G): logZ 1.6e-14, log-density 1.4e-07; reference: logZ 0.0e+00, log-density 9.0e-15
+- log mean 13.5000, log nu 1.2500 (G): logZ 5.9e-15, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 1.6e-15
+- log mean 13.7500, log nu 1.2500 (G): logZ 4.1e-15, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 4.3e-15
+- log mean 14.2500, log nu 1.2500 (G): logZ 7.6e-15, log-density 4.0e-08; reference: logZ 0.0e+00, log-density 4.0e-15
+- log mean 14.5000, log nu 1.2500 (G): logZ 3.8e-15, log-density 4.5e-08; reference: logZ 0.0e+00, log-density 4.7e-15
+- log mean 14.7500, log nu 1.2500 (G): logZ 3.1e-15, log-density 4.7e-08; reference: logZ 0.0e+00, log-density 4.6e-15
+- log mean 15.0000, log nu 1.2500 (G): logZ 1.4e-14, log-density 1.8e-07; reference: logZ 0.0e+00, log-density 7.8e-15
+- log mean 13.2500, log nu 1.5000 (G): logZ 4.6e-15, log-density 1.4e-08; reference: logZ 0.0e+00, log-density 1.4e-15
+- log mean 13.5000, log nu 1.5000 (G): logZ 3.3e-15, log-density 1.3e-08; reference: logZ 0.0e+00, log-density 3.6e-15
+- log mean 13.7500, log nu 1.5000 (G): logZ 4.2e-15, log-density 2.6e-08; reference: logZ 0.0e+00, log-density 3.5e-15
+- log mean 14.0000, log nu 1.5000 (G): logZ 4.0e-15, log-density 3.6e-08; reference: logZ 0.0e+00, log-density 2.1e-15
+- log mean 14.2500, log nu 1.5000 (G): logZ 4.8e-15, log-density 4.3e-08; reference: logZ 0.0e+00, log-density 3.4e-15
+- log mean 14.5000, log nu 1.5000 (G): logZ 9.0e-15, log-density 1.0e-07; reference: logZ 0.0e+00, log-density 4.0e-15
+- log mean 14.7500, log nu 1.5000 (G): logZ 6.2e-15, log-density 9.7e-08; reference: logZ 0.0e+00, log-density 2.8e-15
+- log mean 15.0000, log nu 1.5000 (G): logZ 9.0e-15, log-density 1.4e-07; reference: logZ 0.0e+00, log-density 4.3e-15
+- log mean 13.0000, log nu 1.7500 (G): logZ 3.5e-15, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 2.1e-15
+- log mean 13.2500, log nu 1.7500 (G): logZ 3.8e-15, log-density 1.5e-08; reference: logZ 0.0e+00, log-density 1.4e-15
+- log mean 13.5000, log nu 1.7500 (G): logZ 4.2e-15, log-density 1.8e-08; reference: logZ 0.0e+00, log-density 4.0e-15
+- log mean 13.7500, log nu 1.7500 (G): logZ 1.6e-15, log-density 2.7e-08; reference: logZ 0.0e+00, log-density 3.8e-15
+- log mean 14.0000, log nu 1.7500 (G): logZ 2.2e-15, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 4.9e-15
+- log mean 14.2500, log nu 1.7500 (G): logZ 9.2e-15, log-density 8.6e-08; reference: logZ 0.0e+00, log-density 3.4e-15
+- log mean 14.5000, log nu 1.7500 (G): logZ 1.1e-15, log-density 4.4e-08; reference: logZ 0.0e+00, log-density 6.3e-15
+- log mean 14.7500, log nu 1.7500 (G): logZ 4.7e-15, log-density 1.2e-07; reference: logZ 0.0e+00, log-density 1.1e-14
+- log mean 15.0000, log nu 1.7500 (G): logZ 8.1e-15, log-density 1.5e-07; reference: logZ 0.0e+00, log-density 6.4e-15
+- log mean 12.7500, log nu 2.0000 (G): logZ 3.7e-15, log-density 1.6e-08; reference: logZ 0.0e+00, log-density 1.0e-15
+- log mean 13.0000, log nu 2.0000 (G): logZ 2.8e-15, log-density 1.4e-08; reference: logZ 0.0e+00, log-density 8.4e-16
+- log mean 13.2500, log nu 2.0000 (G): logZ 3.3e-15, log-density 1.5e-08; reference: logZ 0.0e+00, log-density 1.2e-15
+- log mean 13.5000, log nu 2.0000 (G): logZ 2.6e-15, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 3.7e-15
+- log mean 13.7500, log nu 2.0000 (G): logZ 2.2e-15, log-density 2.9e-08; reference: logZ 0.0e+00, log-density 2.8e-15
+- log mean 14.0000, log nu 2.0000 (G): logZ 7.5e-15, log-density 7.1e-08; reference: logZ 0.0e+00, log-density 2.0e-15
+- log mean 14.2500, log nu 2.0000 (G): logZ 2.0e-15, log-density 2.1e-08; reference: logZ 0.0e+00, log-density 4.1e-15
+- log mean 14.5000, log nu 2.0000 (G): logZ 1.8e-15, log-density 5.6e-08; reference: logZ 0.0e+00, log-density 4.5e-15
+- log mean 14.7500, log nu 2.0000 (G): logZ 5.3e-15, log-density 1.5e-07; reference: logZ 0.0e+00, log-density 3.2e-15
+- log mean 15.0000, log nu 2.0000 (G): logZ 8.9e-15, log-density 2.1e-07; reference: logZ 0.0e+00, log-density 5.7e-15
+- log mean 13.2500, log nu 2.2500 (G): logZ 1.4e-15, log-density 2.6e-08; reference: logZ 0.0e+00, log-density 2.5e-15
+- log mean 13.5000, log nu 2.2500 (G): logZ 3.4e-15, log-density 3.3e-08; reference: logZ 0.0e+00, log-density 1.5e-15
+- log mean 13.7500, log nu 2.2500 (G): logZ 6.9e-15, log-density 6.7e-08; reference: logZ 0.0e+00, log-density 3.5e-15
+- log mean 14.0000, log nu 2.2500 (G): logZ 2.9e-15, log-density 4.4e-08; reference: logZ 0.0e+00, log-density 5.3e-15
+- log mean 14.2500, log nu 2.2500 (G): logZ 1.3e-15, log-density 2.6e-08; reference: logZ 0.0e+00, log-density 4.4e-15
+- log mean 14.5000, log nu 2.2500 (G): logZ 3.0e-15, log-density 1.1e-07; reference: logZ 0.0e+00, log-density 5.9e-15
+- log mean 14.7500, log nu 2.2500 (G): logZ 2.6e-15, log-density 1.2e-07; reference: logZ 0.0e+00, log-density 4.8e-15
+- log mean 15.0000, log nu 2.2500 (G): logZ 7.1e-15, log-density 2.2e-07; reference: logZ 0.0e+00, log-density 5.4e-15
+- log mean 12.7500, log nu 2.5000 (G): logZ 4.2e-15, log-density 2.5e-08; reference: logZ 0.0e+00, log-density 1.8e-15
+- log mean 13.0000, log nu 2.5000 (G): logZ 1.2e-15, log-density 1.2e-08; reference: logZ 0.0e+00, log-density 3.3e-15
+- log mean 13.2500, log nu 2.5000 (G): logZ 1.5e-15, log-density 2.5e-08; reference: logZ 0.0e+00, log-density 1.7e-15
+- log mean 13.5000, log nu 2.5000 (G): logZ 2.5e-15, log-density 3.1e-08; reference: logZ 0.0e+00, log-density 1.9e-15
+- log mean 13.7500, log nu 2.5000 (G): logZ 1.6e-16, log-density 3.5e-08; reference: logZ 0.0e+00, log-density 2.1e-15
+- log mean 14.0000, log nu 2.5000 (G): logZ 4.8e-15, log-density 1.0e-07; reference: logZ 0.0e+00, log-density 4.3e-15
+- log mean 14.2500, log nu 2.5000 (G): logZ 8.7e-15, log-density 1.5e-07; reference: logZ 0.0e+00, log-density 5.6e-15
+- log mean 14.5000, log nu 2.5000 (G): logZ 1.2e-15, log-density 8.8e-08; reference: logZ 0.0e+00, log-density 3.6e-15
+- log mean 14.7500, log nu 2.5000 (G): logZ 1.4e-15, log-density 1.3e-07; reference: logZ 0.0e+00, log-density 6.1e-15
+- log mean 15.0000, log nu 2.5000 (G): logZ 7.7e-15, log-density 3.2e-07; reference: logZ 0.0e+00, log-density 1.0e-14
+- log mean 12.2500, log nu 2.7500 (G): logZ 1.6e-15, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 5.8e-16
+- log mean 12.5000, log nu 2.7500 (G): logZ 2.2e-15, log-density 2.0e-08; reference: logZ 0.0e+00, log-density 8.5e-16
+- log mean 12.7500, log nu 2.7500 (G): logZ 1.9e-15, log-density 2.6e-08; reference: logZ 0.0e+00, log-density 1.8e-15
+- log mean 13.0000, log nu 2.7500 (G): logZ 1.6e-15, log-density 2.6e-08; reference: logZ 0.0e+00, log-density 1.5e-15
+- log mean 13.2500, log nu 2.7500 (G): logZ 4.2e-16, log-density 2.2e-08; reference: logZ 0.0e+00, log-density 3.7e-15
+- log mean 13.5000, log nu 2.7500 (G): logZ 2.0e-15, log-density 4.8e-08; reference: logZ 0.0e+00, log-density 1.9e-15
+- log mean 13.7500, log nu 2.7500 (G): logZ 8.9e-16, log-density 2.1e-08; reference: logZ 0.0e+00, log-density 3.4e-15
+- log mean 14.0000, log nu 2.7500 (G): logZ 4.4e-15, log-density 9.6e-08; reference: logZ 0.0e+00, log-density 4.4e-15
+- log mean 14.2500, log nu 2.7500 (G): logZ 4.2e-15, log-density 1.2e-07; reference: logZ 0.0e+00, log-density 2.6e-15
+- log mean 14.5000, log nu 2.7500 (G): logZ 4.8e-16, log-density 9.5e-08; reference: logZ 0.0e+00, log-density 3.2e-15
+- log mean 14.7500, log nu 2.7500 (G): logZ 4.5e-15, log-density 2.6e-07; reference: logZ 0.0e+00, log-density 8.4e-15
+- log mean 15.0000, log nu 2.7500 (G): logZ 5.7e-15, log-density 3.4e-07; reference: logZ 0.0e+00, log-density 1.3e-14
+- log mean 12.2500, log nu 3.0000 (G): logZ 2.2e-16, log-density 1.1e-08; reference: logZ 0.0e+00, log-density 7.3e-16
+- log mean 12.5000, log nu 3.0000 (G): logZ 1.7e-15, log-density 1.5e-08; reference: logZ 0.0e+00, log-density 1.7e-15
+- log mean 12.7500, log nu 3.0000 (G): logZ 1.9e-15, log-density 1.7e-08; reference: logZ 0.0e+00, log-density 1.7e-15
+- log mean 13.0000, log nu 3.0000 (G): logZ 2.9e-15, log-density 3.6e-08; reference: logZ 0.0e+00, log-density 1.7e-15
+- log mean 13.2500, log nu 3.0000 (G): logZ 8.2e-16, log-density 1.6e-08; reference: logZ 0.0e+00, log-density 2.6e-15
+- log mean 13.5000, log nu 3.0000 (G): logZ 2.0e-15, log-density 3.8e-08; reference: logZ 0.0e+00, log-density 6.5e-16
+- log mean 13.7500, log nu 3.0000 (G): logZ 2.4e-15, log-density 8.8e-08; reference: logZ 0.0e+00, log-density 5.6e-15
+- log mean 14.0000, log nu 3.0000 (G): logZ 2.3e-15, log-density 8.2e-08; reference: logZ 0.0e+00, log-density 3.6e-15
+- log mean 14.2500, log nu 3.0000 (G): logZ 2.3e-15, log-density 5.2e-08; reference: logZ 0.0e+00, log-density 1.1e-14
+- log mean 14.5000, log nu 3.0000 (G): logZ 3.7e-15, log-density 3.1e-07; reference: logZ 0.0e+00, log-density 9.0e-15
+- log mean 14.7500, log nu 3.0000 (G): logZ 2.6e-15, log-density 2.5e-07; reference: logZ 0.0e+00, log-density 7.1e-15
+- log mean 15.0000, log nu 3.0000 (G): logZ 5.7e-15, log-density 4.9e-07; reference: logZ 0.0e+00, log-density 1.8e-14

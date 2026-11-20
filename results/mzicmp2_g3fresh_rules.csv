@@ -1,0 +1,3 @@
+"rule","value","pass"
+"grBAR_free failures at most 5% in every setting",0.01,TRUE
+"grid-start data sets: grBAR_free minus grBAR_true, mean MCC (failures as 0) at least -0.05",-0.0390563671007594,TRUE
