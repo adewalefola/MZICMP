@@ -20,10 +20,21 @@ regression* (work in progress).
 
 ## The fitting function
 
-`mzicmp_grbar(X, y, groups)` (in `code/R/mzicmp_fit.R`) fits group BAR with the dispersion estimated, as described in
-Section 4: the ridge start with the grid start as fallback, the path over 50 values of lambda, and the choice by BIC.
-The same covariates enter the mean and the zero part. It returns the selected groups of each part, the estimates,
-tau-hat = log nu-hat and the path. When tau-hat ends within 1e-3 of a bound of [-6, 3], it gives a warning with the
+`mzicmp_grbar(X, y, groups, Z = NULL, zgroups = NULL, keep = NULL)` (in `code/R/mzicmp_fit.R`) fits group BAR with
+the dispersion estimated, as described in Section 4: the ridge start with the grid start as fallback, the path over 50
+values of lambda, and the choice by BIC. By default the same covariates and groups enter the mean and the zero part.
+Two options:
+
+- `Z` and `zgroups`: the covariates of the zero part and their group labels, when they differ from those of the mean
+  part.
+- `keep = list(count = ..., zero = ...)`: labels of groups that are never penalized and so always stay in the model,
+  for example age given as a set of indicators. Their coefficients are counted in k of the BIC.
+
+For example, `mzicmp_grbar(X, y, groups, Z = X[, 1:8], zgroups = rep(1:2, each = 4), keep = list(count = 1))` uses
+only the first eight columns, in two groups, in the zero part and keeps group 1 of the mean part in the model. With
+the defaults the results are identical to those of the earlier version (`code/R/frozen/mzicmp_fit_v1.R`).
+
+The function returns the selected groups of each part, the estimates, tau-hat = log nu-hat and the path. When tau-hat ends within 1e-3 of a bound of [-6, 3], it gives a warning with the
 advice of Section 4.5: rerun the path with nu fixed at 1, refit both models without the penalty over a grid of tau,
 and keep the one with the lower BIC.
 
@@ -66,8 +77,9 @@ so scripts that compare with earlier runs need those runs first.
 - Further analyses: `run_s1_refits.R`, `summarize_s1_refits.R` and `table_s1_refits.R` (unpenalized refits at a
   common nu); `run_s2_bound.R` and `summarize_s2_bound.R` (data sets with nu-hat at a bound);
   `run_s3_interior.R` and `summarize_s3_interior.R` (rerunning the path at a fixed nu).
-- Tests: `test_mzicmp_fit.R` (the fitting function against earlier fits) and `test_mzicmp_app.R` (the group LASSO
-  with weights sqrt(p_g) against the earlier code).
+- Tests: `test_mzicmp_fit.R` (the fitting function against earlier fits), `test_mzicmp_fit2.R` (the options `Z`,
+  `zgroups` and `keep`: identical results with the defaults, and with every group kept the unpenalized fit) and
+  `test_mzicmp_app.R` (the group LASSO with weights sqrt(p_g) against the earlier code).
 
 The scripts that use the 200-bit reference also need Rmpfr and the MPFR headers (see Requirements), and
 `check_p4_grid.R` needs COMPoissonReg.
