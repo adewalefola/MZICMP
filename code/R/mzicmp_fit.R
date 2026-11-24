@@ -53,9 +53,9 @@ mzicmp_grbar <- function(X, y, groups, Z = NULL, zgroups = NULL, keep = NULL, hy
   key <- paste(c(sel$count, K + sel$zero), collapse = ",")
   d <- abs(tau - c(-6, 3)); at_bound <- min(d) < 1e-3; which_bound <- if (at_bound) c("lower", "upper")[which.min(d)] else NA_character_
   if (at_bound)
-    warning(sprintf(paste0("tau-hat = log nu-hat = %.4f is at the %s bound of [-6, 3] (groups selected: count {%s}, zero {%s}). ",
-                           "Advice (Section 4.5): rerun the path with nu fixed at 1, refit this model and the new one without the ",
-                           "penalty over a grid of tau from -6 to 3, and keep the one with the lower BIC."),
+    warning(sprintf(paste0("tau-hat = log nu-hat = %.4f is at the %s bound of [-6, 3] (groups selected: count {%s}, zero {%s}); ",
+                           "at_bound is TRUE in the result. Such fits are flagged, not changed (Section 4.5): at the lower bound the ",
+                           "CMP component is close to its geometric limit, and with no group selected nu may absorb the overdispersion."),
                     tau, which_bound, paste(sel$count, collapse = ","), paste(sel$zero, collapse = ",")), call. = FALSE)
   list(ok = TRUE, why = NA_character_, par = par, tau = tau, nu = exp(tau), groups = sel, key = key, index = i, lambda = lams[i],
        bic = P[[i]]$bic, at_bound = at_bound, which_bound = which_bound, start = start, path = path,

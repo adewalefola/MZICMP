@@ -34,9 +34,11 @@ For example, `mzicmp_grbar(X, y, groups, Z = X[, 1:8], zgroups = rep(1:2, each =
 only the first eight columns, in two groups, in the zero part and keeps group 1 of the mean part in the model. With
 the defaults the results are identical to those of the earlier version (`code/R/frozen/mzicmp_fit_v1.R`).
 
-The function returns the selected groups of each part, the estimates, tau-hat = log nu-hat and the path. When tau-hat ends within 1e-3 of a bound of [-6, 3], it gives a warning with the
-advice of Section 4.5: rerun the path with nu fixed at 1, refit both models without the penalty over a grid of tau,
-and keep the one with the lower BIC.
+The function returns the selected groups of each part, the estimates, tau-hat = log nu-hat and the path. When tau-hat
+ends within 1e-3 of a bound of [-6, 3], `at_bound` is TRUE and the function gives a warning. As in Section 4.5, such
+fits are flagged, not changed: at the lower bound the CMP component is close to its geometric limit, and with no group
+selected nu may absorb the overdispersion of the counts. The reruns at a fixed nu in `code/scripts/run_s3_interior.R`
+were an exploratory check on the simulated data sets, not part of the method.
 
 ## Requirements
 
