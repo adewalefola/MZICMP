@@ -12,9 +12,10 @@ regression* (work in progress).
     to order three by truncated Taylor arithmetic;
   - `cmp_mpfr_ref.cpp`, `cmp_mpfr_ref2.cpp`: the 200-bit MPFR reference, used only in the accuracy checks.
 - `code/R/` – the MZICMP likelihood, score and observed information; the hybrid evaluator (`mzicmp2_hybrid.R`), which
-  uses the expansion in the cells of the region table and the series elsewhere; group BAR, the group LASSO and the
-  adaptive group LASSO with the starts and safeguards of Section 4 of the paper; the data generators of the
-  simulation study; `mzicmp_fit.R`; and `mzicmp_app.R` (the group LASSO with weights sqrt(p_g), refits, predictions).
+  uses the expansion in the cells of the region table and the series elsewhere; group BAR, the cyclic group BAR, the
+  group LASSO and the grouped RSO with the starts and safeguards of Section 4 of the paper; the ZINB helpers
+  (`zinb.R`, `jstart.R`); the data generators of the simulation study; `mzicmp_fit.R`; and `mzicmp_app.R` (the group
+  LASSO with weights sqrt(p_g), refits, predictions).
 - `results/csda_p2_regions.csv` – the frozen region table of the hybrid.
 - `code/scripts/` – the example, and the scripts of the checks and analyses (below).
 
@@ -88,4 +89,5 @@ The scripts that use the 200-bit reference also need Rmpfr and the MPFR headers 
 
 ## Status
 
-Work in progress; the scripts of the main simulation study and of the application will be added.
+The code and scripts of the checks and analyses reported in the paper are included. The scripts of the main
+simulation study and of the application will be added.

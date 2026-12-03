@@ -43,13 +43,6 @@ grrso_core <- function(XtX, Xty, yty, grp, d, w, budget, tau, start = NULL, line
   # the rounding residue (1e-11 to 1e-9 of tau) that the line search leaves where the optimum is zero (fix of 2026-11-04).
   if (is.null(zero_tol)) zero_tol <- if (line == "golden") 2e-3 else 1e-6
   if (is.null(max_sweeps)) max_sweeps <- if (line == "golden") 50L else 2000L
-  if (identical(getOption("grrso.engine"), "cpp")) {            # same algorithm in C++ (code/src/grrso_fast.cpp)
-    f <- grrso_core_cpp(XtX, Xty, yty, as.integer(grp), as.numeric(d), as.numeric(w), as.integer(budget), as.numeric(tau),
-                        if (is.null(start)) NULL else as.numeric(start), as.integer(line == "exact"), tol, zero_tol, as.integer(max_sweeps))
-    u <- drop(f$u)
-    return(list(u = u, kappa = drop(f$kappa), coef = drop(f$coef), loss = f$loss, support = which(u > 0),
-                converged = f$converged, sweeps = f$sweeps))
-  }
   G <- length(d); B <- max(budget)
   stopifnot(length(w) == G, length(budget) == G, length(tau) == B, all(tau > 0), all(w > 0))
   wc <- w[grp]
